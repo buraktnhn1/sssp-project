@@ -1,0 +1,8 @@
+﻿  sssp-project.cpp
+C:\Users\hp\Desktop\sssp-project\sssp-project\sssp-project.cpp(12,23): warning C4244: 'başlatılıyor': 'double' - '__int64' dönüşümü; veri kaybı olabilir
+  Kod üretiliyor
+  8 of 444 functions ( 1.8%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    37 functions had inline decision re-evaluated but remain unchanged
+  Kodun üretilmesi tamamlandı
+  sssp-project.vcxproj -> C:\Users\hp\Desktop\sssp-project\x64\Release\sssp-project.exe
